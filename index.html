@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Edward</title>
+  <style>
+    :root {
+      --bg: #f7f5f2;
+      --fg: #1c1917;
+      --muted: #57534e;
+      --line: #e7e3de;
+      --card: #fffcf8;
+      --focus: #1c1917;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #161513;
+        --fg: #f4f0ea;
+        --muted: #a8a29e;
+        --line: #2e2c29;
+        --card: #1e1d1a;
+        --focus: #f4f0ea;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      justify-content: safe center;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 1.0625rem;
+      line-height: 1.65;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page {
+      width: 100%;
+      max-width: 36rem;
+      display: flex;
+      flex-direction: column;
+      padding: 4.5rem 1.5rem 3.5rem;
+    }
+
+    header {
+      margin-bottom: 3.25rem;
+    }
+
+    h1 {
+      font-size: clamp(2.35rem, 6vw, 3.15rem);
+      font-weight: 600;
+      letter-spacing: -0.035em;
+      line-height: 1.1;
+    }
+
+    .tagline {
+      margin-top: 0.7rem;
+      max-width: 28rem;
+      color: var(--muted);
+      font-size: 1.125rem;
+      line-height: 1.5;
+    }
+
+    main {
+      display: flex;
+      flex-direction: column;
+      gap: 2.75rem;
+    }
+
+    h2 {
+      margin-bottom: 0.85rem;
+      color: var(--muted);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    .about p {
+      max-width: 34rem;
+    }
+
+    .project {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 0.75rem;
+      padding: 1.25rem 1.35rem 1.3rem;
+    }
+
+    .project h3 {
+      font-size: 1.0625rem;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+      line-height: 1.35;
+    }
+
+    .project p {
+      margin-top: 0.35rem;
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+
+    footer {
+      padding-top: 3.25rem;
+      color: var(--muted);
+      font-size: 0.9375rem;
+    }
+
+    footer a {
+      color: var(--fg);
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.18em;
+    }
+
+    footer a:hover {
+      text-decoration-thickness: 2px;
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 3px;
+      border-radius: 2px;
+    }
+
+    @media (max-width: 480px) {
+      .page {
+        padding: 3rem 1.25rem 2.75rem;
+      }
+
+      header {
+        margin-bottom: 2.5rem;
+      }
+
+      main {
+        gap: 2.25rem;
+      }
+
+      footer {
+        padding-top: 2.75rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <h1>Edward</h1>
+      <p class="tagline">A short tagline about you goes here.</p>
+    </header>
+
+    <main>
+      <section class="about" aria-labelledby="about-heading">
+        <h2 id="about-heading">About</h2>
+        <p>A sentence or two about you goes here.</p>
+      </section>
+
+      <section class="projects" aria-labelledby="projects-heading">
+        <h2 id="projects-heading">Projects</h2>
+        <article class="project">
+          <h3>Project title</h3>
+          <p>A brief description of this project goes here.</p>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <a href="https://github.com/Earthrift">GitHub</a>
+    </footer>
+  </div>
+</body>
+</html>
